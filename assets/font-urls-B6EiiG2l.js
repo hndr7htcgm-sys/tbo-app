@@ -1,0 +1,1 @@
+var e={serif:`/tbo-app/assets/LiberationSerif-Regular-Cr7cZAKf.ttf`,serifBold:`/tbo-app/assets/LiberationSerif-Bold-Bjzsl_VW.ttf`,serifItalic:`/tbo-app/assets/LiberationSerif-Italic-aMFPNCDF.ttf`,mono:`/tbo-app/assets/LiberationMono-Regular-BwO1mv1O.ttf`,monoBold:`/tbo-app/assets/LiberationMono-Bold-BLs3BoAV.ttf`};export{e as FONT_URLS};
